@@ -1,0 +1,10 @@
+ft_malcolm
+
+obj/
+*.o
+*.d
+
+.vscode/
+.history/
+
+.log
